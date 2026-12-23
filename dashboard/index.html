@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIBU LTD. | Campaign Dashboard</title>
+<style>
+:root{--navy:#101c32;--gold:#d5b56a;--ink:#182338;--muted:#687386;--paper:#f4f6fa;--line:#e4e8ef;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
+header{background:var(--navy);color:white;padding:30px max(22px,calc((100% - 1120px)/2));border-bottom:4px solid var(--gold)}
+.kicker{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:2px}h1{font-size:30px;margin:4px 0}header p{margin:4px 0;color:#dce3ee}
+main{max-width:1120px;margin:24px auto;padding:0 20px}.notice{background:#fff8e8;border:1px solid #ead8aa;color:#6d5521;padding:12px 15px;border-radius:10px;margin-bottom:18px}
+.toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:18px 0;flex-wrap:wrap}.pill{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 13px;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card,.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 3px 12px #16233b08}
+.label{color:var(--muted);font-size:13px}.value{font-size:28px;font-weight:750;margin:7px 0 0}.sub{color:#16805b;font-size:12px;margin-top:3px}
+.panels{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin-top:14px}.panel h2{font-size:17px;margin:0 0 15px}
+.bar-row{display:grid;grid-template-columns:95px 1fr 65px;gap:10px;align-items:center;margin:15px 0;font-size:13px}.track{height:10px;border-radius:20px;background:#edf0f5;overflow:hidden}.fill{height:100%;background:var(--gold);border-radius:20px}
+.goal{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}.goal:last-child{border:0}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}
+footer{color:var(--muted);font-size:12px;padding:24px 0;text-align:center}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.panels{grid-template-columns:1fr}.value{font-size:24px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}h1{font-size:25px}}
+</style>
+</head>
+<body>
+<header><div class="kicker">RIBU LTD. · TIME IS YOUR STYLE.</div><h1>Digital Campaign Dashboard</h1><p>Four-week wristwatch campaign · India · Affordable-premium positioning</p></header>
+<main>
+<div class="notice"><strong>Academic demo dashboard:</strong> Every figure below is an illustrative planning assumption, not live analytics or actual campaign performance.</div>
+<div class="toolbar"><strong>Campaign overview</strong><span class="pill">Planning scenario · 4 weeks</span></div>
+<section class="grid">
+<div class="card"><div class="label">Planned media budget</div><div class="value">₹15,000</div><div class="sub">Illustrative allocation</div></div>
+<div class="card"><div class="label">Impressions target</div><div class="value">60,000</div><div class="sub">Proposed delivery</div></div>
+<div class="card"><div class="label">Reach target</div><div class="value">40,000</div><div class="sub">Unique people</div></div>
+<div class="card"><div class="label">Click target</div><div class="value">1,500</div><div class="sub">CTR assumption: 2.5%</div></div>
+</section>
+<section class="panels">
+<div class="panel"><h2>Budget allocation</h2>
+<div class="bar-row"><span>Instagram</span><div class="track"><div class="fill" style="width:100%"></div></div><b>₹6,000</b></div>
+<div class="bar-row"><span>Google Ads</span><div class="track"><div class="fill" style="width:75%"></div></div><b>₹4,500</b></div>
+<div class="bar-row"><span>Facebook</span><div class="track"><div class="fill" style="width:50%"></div></div><b>₹3,000</b></div>
+<div class="bar-row"><span>LinkedIn</span><div class="track"><div class="fill" style="width:25%"></div></div><b>₹1,500</b></div>
+<p class="label">Total planned spend: ₹15,000</p></div>
+<div class="panel"><h2>Campaign KPI targets</h2>
+<div class="goal"><span>Click-through rate</span><strong>2.5%</strong></div>
+<div class="goal"><span>Average CPC</span><strong>₹10</strong></div>
+<div class="goal"><span>Landing-page visits</span><strong>1,350</strong></div>
+<div class="goal"><span>Meaningful actions</span><strong>100</strong></div>
+<div class="goal"><span>Visit-to-action rate</span><strong>7.4%</strong></div>
+</div>
+</section>
+<section class="panel" style="margin-top:14px"><h2>Channel strategy</h2>
+<table><thead><tr><th>Channel</th><th>Role</th><th>Core format</th><th>CTA</th></tr></thead><tbody>
+<tr><td>Instagram</td><td>Visual discovery</td><td>Reels, Stories, carousel</td><td>Explore collection</td></tr>
+<tr><td>Facebook</td><td>Reach and engagement</td><td>Feed ads, carousel</td><td>See styles</td></tr>
+<tr><td>Google Search</td><td>Capture search intent</td><td>Responsive search ad</td><td>Learn more</td></tr>
+<tr><td>LinkedIn</td><td>Professional positioning</td><td>Sponsored/organic post</td><td>Explore</td></tr>
+</tbody></table></section>
+<section class="panel" style="margin-top:14px"><h2>Measurement checklist</h2>
+<table><tbody>
+<tr><td>Awareness</td><td>Reach, impressions, frequency</td></tr>
+<tr><td>Engagement</td><td>Likes, comments, saves, shares, video views</td></tr>
+<tr><td>Traffic</td><td>Clicks, CTR, CPC, landing-page visits</td></tr>
+<tr><td>Action</td><td>Enquiries, add-to-cart, purchases, conversion rate</td></tr>
+<tr><td>Efficiency</td><td>Spend, cost per action, return on ad spend (when revenue data exists)</td></tr>
+</tbody></table></section>
+<footer>RIBU LTD. · ADOBE Digital Marketing Skill Development Project · Illustrative academic model</footer>
+</main></body></html>
