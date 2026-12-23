@@ -10,6 +10,13 @@ RIBU LTD. is a hypothetical watch brand created for an academic digital-marketin
 
 > Academic concept only: product specifications, prices, campaign budgets, audience estimates and KPI targets in this repository are illustrative planning assumptions, not actual company results or live ad-platform data.
 
+
+## Dashboard Preview
+
+![RIBU LTD. Digital Marketing Campaign Dashboard](assets/campaign-dashboard.svg)
+
+[Open the full dashboard](dashboard/index.html)
+
 ## Repository guide
 - [Campaign strategy](CAMPAIGN-STRATEGY.md) — brand, objectives, audience, positioning and channel plan.
 - [Ad creatives and copy](CREATIVES.md) — ready-to-adapt social, search and LinkedIn advertisements.
